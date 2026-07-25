@@ -1,0 +1,25 @@
+{
+    "balance": 354,
+    "transactions": [
+        {
+            "type": "tabish",
+            "amount": 33
+        },
+        {
+            "type": "gg",
+            "amount": 1
+        },
+        {
+            "type": "tabish",
+            "amount": 33
+        },
+        {
+            "type": "salary",
+            "amount": 333
+        },
+        {
+            "type": "sdf",
+            "amount": 44
+        }
+    ]
+}

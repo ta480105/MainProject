@@ -1,0 +1,7 @@
+while True:
+    print("MINI ATM SYSTEM")
+    print("1. Check balance")
+    print("2. Deposit Money")
+    print("3. Withdraw Money")
+    print("4. Transaction History")
+    print("5. Exit")
