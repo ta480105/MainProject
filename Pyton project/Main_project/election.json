@@ -1,0 +1,39 @@
+{
+    "candidates": [
+        {
+            "Candidant Id: ": 1,
+            "Name: ": "tabish",
+            "Party: ": "alam",
+            "Age: ": 33,
+            "Sysmbol: ": "lotus",
+            "votes: ": 0
+        },
+        {
+            "Candidant Id: ": 2,
+            "Name: ": "tabish",
+            "Party: ": "alam",
+            "Age: ": 33,
+            "Sysmbol: ": "sl",
+            "votes: ": 0
+        },
+        {
+            "Candidant Id: ": 3,
+            "Name: ": "khalid",
+            "Party: ": "alam",
+            "Age: ": 34,
+            "Sysmbol: ": "lotus",
+            "votes: ": 0
+        }
+    ],
+    "voter": [
+        {
+            "Voter id": 1,
+            "Voter Name": "tabish",
+            "Voter Gender": "Male",
+            "Voter age": 33,
+            "voter aadhar": "820173666443",
+            "Password": "tabish",
+            "Has voter": false
+        }
+    ]
+}
